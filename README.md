@@ -1,4 +1,6 @@
-# 📱 APP_DEV_PRATICE
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="APP_DEV_PRATICE — Flutter and Kotlin practice projects">
+</h1>
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/APP_DEV_PRATICE?style=for-the-badge&color=brightgreen)
 ![GitHub Stars](https://img.shields.io/github/stars/H0NEYP0T-466/APP_DEV_PRATICE?style=for-the-badge&color=yellow)
