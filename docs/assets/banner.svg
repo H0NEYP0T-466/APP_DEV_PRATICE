@@ -1,11 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
-<title id="t">APP_DEV_PRATICE</title><desc id="d">A luminous sculptural smartphone floats over colorful folded ribbons, evoking hands-on Flutter and Kotlin mobile development.</desc>
-<defs><radialGradient id="bg" cx="79%" cy="51%" r="75%"><stop stop-color="#263458"/><stop offset=".53" stop-color="#111b35"/><stop offset="1" stop-color="#080e1e"/></radialGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#43546b"/><stop offset=".32" stop-color="#17263d"/><stop offset=".57" stop-color="#19263d"/><stop offset="1" stop-color="#080f1c"/></linearGradient><linearGradient id="metal"><stop stop-color="#112233"/><stop offset=".2" stop-color="#dce8f0"/><stop offset=".43" stop-color="#677a95"/><stop offset=".7" stop-color="#1c314c"/><stop offset="1" stop-color="#98adc7"/></linearGradient><linearGradient id="blue" x2="1" y2="1"><stop stop-color="#b4fffa"/><stop offset=".35" stop-color="#47c9f0"/><stop offset="1" stop-color="#2773ec"/></linearGradient><linearGradient id="orange" x2="0" y2="1"><stop stop-color="#ffd393"/><stop offset=".55" stop-color="#f28759"/><stop offset="1" stop-color="#972eb4"/></linearGradient><clipPath id="round"><rect width="1200" height="320" rx="20"/></clipPath></defs>
-<g clip-path="url(#round)"><rect width="1200" height="320" fill="url(#bg)"/>
-<path d="M585 290Q739 236 842 259T1240 105M608 308Q774 268 876 282T1240 151" fill="none" stroke="#6c99c6" stroke-opacity=".17" stroke-width="2"/>
-<ellipse cx="947" cy="268" rx="235" ry="28" fill="#060c19" opacity=".63"/>
-<path d="M715 227 918 76 1036 125 832 278Z" fill="url(#blue)"/><path d="M715 227 832 278 832 292 715 241Z" fill="#254eab"/><path d="M832 278 1036 125v14L832 292Z" fill="#162d6e"/><path d="M715 227 918 76 1036 125" stroke="#9df9ff" stroke-opacity=".75" stroke-width="2" fill="none"/>
-<path d="M915 264 1058 157 1153 201 1006 310Z" fill="url(#orange)"/><path d="M915 264 1006 310v14l-91-47z" fill="#992e8c"/><path d="M1006 310 1153 201v14l-147 109z" fill="#663175"/>
-<g transform="translate(941 151) rotate(27) scale(.91)"><rect x="-74" y="-136" width="151" height="278" rx="24" fill="#060a16" transform="translate(11 9)"/><rect x="-74" y="-136" width="151" height="278" rx="25" fill="url(#metal)"/><rect x="-69" y="-132" width="141" height="269" rx="21" fill="#080c16"/><rect x="-64" y="-127" width="131" height="259" rx="18" fill="url(#glass)"/><path d="M-64-74 67-127V-43L-64 58Z" fill="#a5eafd" opacity=".10"/><path d="M-64 75 67-21v44L-64 112Z" fill="#38a9dd" opacity=".10"/><rect x="-20" y="-119" width="42" height="8" rx="4" fill="#060b16"/><circle cx="15" cy="-115" r="2.1" fill="#5a8199"/><path d="M-40 38 18-53H50L-7 38 37 99H4Z" fill="url(#blue)"/><path d="M-4 38 15 10 56 10 21 62Z" fill="#b6fdf2"/><path d="M-39 38-7 38 37 99H4Z" fill="#1e5ccf"/><rect x="-20" y="119" width="42" height="4" rx="2" fill="#b0d1da" opacity=".52"/><path d="M73-68v45M-75-63v-28" stroke="#d7e7f4" stroke-width="3" stroke-linecap="round"/></g>
-<path d="M741 57h15m-7-7v14m355 40h17m-8-8v16" stroke="#a5eaff" stroke-width="2"/><circle cx="1080" cy="33" r="3" fill="#ffbd8b"/><circle cx="711" cy="173" r="4" fill="#81ddf0"/>
-<g font-family="Arial,Helvetica,sans-serif"><text x="53" y="147" font-size="67" font-weight="900" letter-spacing="-3" fill="#f4f8ff">APP_DEV_</text><text x="53" y="214" font-size="72" font-weight="900" letter-spacing="-3" fill="#8de9f6">PRATICE</text><text x="58" y="256" font-size="23" fill="#c2d3e5">Make mobile apps, one experiment at a time.</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">APP_DEV_PRATICE</title>
+  <desc id="d">Mobile projects include Fruit Hub, a to-do list and a tip calculator showing a fifteen percent tip on twenty dollars.</desc>
+  <path fill="#c9e8ff" d="M0 0h1200v300H0z"/>
+  <g fill="#162b58" font-family="monospace" font-weight="bold">
+    <text x="42" y="144" font-size="65">APP_DEV_PRATICE</text>
+    <text x="46" y="204" font-size="32" font-family="Arial, sans-serif">Flutter and Kotlin projects</text>
+  </g>
+  <g stroke="#162b58" stroke-width="7">
+    <rect x="676" y="58" width="140" height="211" rx="22" fill="#fff4bd"/>
+    <rect x="1020" y="58" width="140" height="211" rx="22" fill="#ede2ff"/>
+    <rect x="838" y="28" width="160" height="244" rx="23" fill="white"/>
+    <path stroke-linecap="round" d="M734 74h24M906 45h24M1078 74h24M728 252h36M900 255h36M1072 252h36"/>
+  </g>
+  <circle cx="746" cy="167" r="44" fill="#ff8128"/>
+  <path fill="#008453" d="M746 126q-36 0-35-32 35-3 35 32 5-30 36-28-2 31-36 28"/>
+  <path stroke="#fff4bd" stroke-width="6" fill="none" d="M718 163q3-15 16-18"/>
+  <path stroke="#162b58" stroke-width="8" d="M862 88h68M907 132h67M907 172h51M907 212h59"/>
+  <path stroke="#008453" stroke-width="7" fill="none" d="M861 130l10 10 20-22M861 170l10 10 20-22M864 202h19v19h-19z"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-size="30" font-weight="bold" fill="#162b58">
+    <text x="1090" y="129">$20</text>
+    <text x="1090" y="168" fill="#6741b1">+15%</text>
+    <text x="1090" y="220">$23</text>
+  </g>
+  <path stroke="#162b58" stroke-width="3" d="M1044 182h92"/>
+</svg>
